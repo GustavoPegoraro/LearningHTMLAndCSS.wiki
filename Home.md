@@ -1,4 +1,4 @@
-```mermaind
+```mermaid
 
 mindmap
   root((Brainstorm))
